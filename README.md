@@ -18,7 +18,7 @@ learned decoder land next, solver-based data assimilation in early September.
 ## How the code works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[AirfRANS cases<br>unstructured meshes] -->|src/data.py| B[128 x 128 grid<br>and common mask]
     B -->|src/sensors.py| C[Nested sensor sets<br>5 %, 1.5 %, 0.1 %]
     C -->|src/methods| D[Rebuilt fields u, v, p]
